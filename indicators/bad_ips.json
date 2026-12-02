@@ -564,6 +564,13 @@
     "source": "wazuh",
     "strikes": 1
   },
+  "38.211.243.230": {
+    "first_seen": "2026-12-02T10:31:21.205-0500",
+    "last_seen": "2026-12-02T10:31:21.205-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "43.106.53.56": {
     "first_seen": "2026-09-29T00:42:17.045-0400",
     "last_seen": "2026-09-29T00:42:18.617-0400",
