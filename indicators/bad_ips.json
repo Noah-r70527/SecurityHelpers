@@ -613,6 +613,13 @@
     "source": "wazuh",
     "strikes": 2
   },
+  "43.106.78.176": {
+    "first_seen": "2026-12-03T10:02:17.219-0500",
+    "last_seen": "2026-12-03T10:02:17.219-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "43.98.198.110": {
     "first_seen": "2026-09-24T11:26:48.898-0400",
     "last_seen": "2026-09-24T11:32:42.208-0400",
