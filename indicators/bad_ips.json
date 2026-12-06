@@ -468,6 +468,13 @@
     "source": "wazuh",
     "strikes": 7
   },
+  "198.211.114.142": {
+    "first_seen": "2026-12-05T21:12:16.562-0500",
+    "last_seen": "2026-12-05T21:12:16.562-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "198.44.137.54": {
     "first_seen": "2026-10-10T12:41:52.423-0400",
     "last_seen": "2026-10-10T12:41:52.423-0400",
