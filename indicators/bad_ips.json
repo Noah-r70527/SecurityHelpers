@@ -132,6 +132,13 @@
     "source": "ndrtech_firewall",
     "strikes": 1
   },
+  "134.209.122.12": {
+    "first_seen": "2026-12-05T20:18:51.251-0500",
+    "last_seen": "2026-12-05T20:18:51.251-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "137.184.109.221": {
     "first_seen": "2026-12-03T10:57:49.271-0500",
     "last_seen": "2026-12-03T11:05:47.015-0500",
