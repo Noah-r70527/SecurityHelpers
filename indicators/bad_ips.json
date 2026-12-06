@@ -43,10 +43,10 @@
   },
   "107.175.71.126": {
     "first_seen": "2026-12-04T07:29:50.036-0500",
-    "last_seen": "2026-12-04T07:29:50.036-0500",
-    "reason": "Probable port scan detected",
+    "last_seen": "2026-12-06T15:19:02.526-0500",
+    "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 2
+    "strikes": 3
   },
   "108.181.9.166": {
     "first_seen": "2026-11-24T14:28:41.350-0500",
