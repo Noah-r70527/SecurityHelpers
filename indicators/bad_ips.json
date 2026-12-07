@@ -967,5 +967,12 @@
     "reason": "Possible port scan detected",
     "source": "wazuh",
     "strikes": 1
+  },
+  "95.31.136.166": {
+    "first_seen": "2026-12-07T09:21:16.741-0500",
+    "last_seen": "2026-12-07T09:21:16.741-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
   }
 }
