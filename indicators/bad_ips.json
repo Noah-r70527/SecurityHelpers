@@ -510,6 +510,13 @@
     "source": "wazuh",
     "strikes": 1
   },
+  "203.143.21.183": {
+    "first_seen": "2026-12-07T16:53:40.400-0500",
+    "last_seen": "2026-12-07T16:53:40.400-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "204.48.29.147": {
     "first_seen": "2026-10-08T11:46:07.718-0400",
     "last_seen": "2026-10-08T11:46:13.961-0400",
