@@ -762,10 +762,10 @@
   },
   "45.79.152.14": {
     "first_seen": "2026-12-07T20:49:51.398-0500",
-    "last_seen": "2026-12-07T20:49:51.398-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-07T20:50:03.612-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "47.238.90.202": {
     "first_seen": "2026-09-25T19:32:06.867-0400",
