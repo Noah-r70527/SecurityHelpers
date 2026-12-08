@@ -763,9 +763,9 @@
   "45.227.254.132": {
     "first_seen": "2026-12-08T03:41:02.425-0500",
     "last_seen": "2026-12-08T03:41:02.425-0500",
-    "reason": "Probable port scan detected",
+    "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "45.61.188.202": {
     "first_seen": "2026-09-10T22:06:43Z",
