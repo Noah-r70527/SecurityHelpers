@@ -788,6 +788,13 @@
     "source": "wazuh",
     "strikes": 2
   },
+  "45.227.254.130": {
+    "first_seen": "2026-12-08T21:46:39.513-0500",
+    "last_seen": "2026-12-08T21:46:39.513-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "45.227.254.132": {
     "first_seen": "2026-12-08T03:41:02.425-0500",
     "last_seen": "2026-12-08T03:41:02.425-0500",
