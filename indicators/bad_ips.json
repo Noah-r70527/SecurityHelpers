@@ -776,10 +776,10 @@
   },
   "45.148.9.76": {
     "first_seen": "2026-11-22T23:13:42.474-0500",
-    "last_seen": "2026-12-08T21:34:32.569-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-08T21:34:32.587-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 5
+    "strikes": 6
   },
   "45.158.196.112": {
     "first_seen": "2026-09-15T02:37:47.724-0400",
