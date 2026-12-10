@@ -1028,10 +1028,10 @@
   },
   "80.94.92.20": {
     "first_seen": "2026-12-10T00:20:50.922-0500",
-    "last_seen": "2026-12-10T01:09:03.672-0500",
+    "last_seen": "2026-12-10T02:24:07.148-0500",
     "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 4
+    "strikes": 5
   },
   "81.17.24.234": {
     "first_seen": "2026-12-05T19:35:13.168-0500",
