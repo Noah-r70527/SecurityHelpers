@@ -288,10 +288,10 @@
   },
   "160.119.76.156": {
     "first_seen": "2026-12-08T04:05:26.905-0500",
-    "last_seen": "2026-12-08T04:05:26.905-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-10T02:56:13.449-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "160.119.76.163": {
     "first_seen": "2026-12-08T04:26:57.570-0500",
