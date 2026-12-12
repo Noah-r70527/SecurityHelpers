@@ -230,6 +230,13 @@
     "source": "wazuh",
     "strikes": 1
   },
+  "157.230.220.134": {
+    "first_seen": "2026-12-11T21:08:46.167-0500",
+    "last_seen": "2026-12-11T21:08:46.167-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "157.230.225.204": {
     "first_seen": "2026-09-24T11:23:21.823-0400",
     "last_seen": "2026-09-24T11:23:21.954-0400",
