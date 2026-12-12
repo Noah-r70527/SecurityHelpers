@@ -659,10 +659,10 @@
   },
   "206.189.178.30": {
     "first_seen": "2026-12-12T15:27:35.844-0500",
-    "last_seen": "2026-12-12T15:27:35.844-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-12T15:27:38.900-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "206.189.192.101": {
     "first_seen": "2026-10-03T22:30:39.739-0400",
