@@ -1112,10 +1112,10 @@
   },
   "74.235.79.46": {
     "first_seen": "2026-12-12T22:39:44.927-0500",
-    "last_seen": "2026-12-12T22:39:44.927-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-12T22:39:44.929-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "78.110.166.54": {
     "first_seen": "2026-10-05T08:44:58.481-0400",
