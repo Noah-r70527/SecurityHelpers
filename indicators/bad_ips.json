@@ -527,9 +527,9 @@
   "172.110.223.9": {
     "first_seen": "2026-12-15T12:04:22.190-0500",
     "last_seen": "2026-12-15T12:04:22.190-0500",
-    "reason": "Possible port scan detected",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "172.200.175.241": {
     "first_seen": "2026-12-15T08:21:31.335-0500",
