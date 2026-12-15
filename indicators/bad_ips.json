@@ -1168,10 +1168,10 @@
   },
   "72.61.248.57": {
     "first_seen": "2026-12-15T18:42:29.708-0500",
-    "last_seen": "2026-12-15T18:42:29.708-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-15T18:42:29.709-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "72.76.61.220": {
     "first_seen": "2026-12-02T20:58:21.389-0500",
