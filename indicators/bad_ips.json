@@ -1089,6 +1089,13 @@
     "source": "wazuh",
     "strikes": 2
   },
+  "64.23.147.47": {
+    "first_seen": "2026-12-15T12:18:32.034-0500",
+    "last_seen": "2026-12-15T12:18:32.034-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "64.89.161.172": {
     "first_seen": "2026-10-06T10:07:53.658-0400",
     "last_seen": "2026-10-06T10:07:53.658-0400",
