@@ -512,10 +512,10 @@
   },
   "172.110.223.179": {
     "first_seen": "2026-12-07T02:09:26.237-0500",
-    "last_seen": "2026-12-13T07:35:00.185-0500",
-    "reason": "Probable port scan detected",
+    "last_seen": "2026-12-16T17:38:15.386-0500",
+    "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 8
+    "strikes": 9
   },
   "172.110.223.188": {
     "first_seen": "2026-10-09T19:03:59.286-0400",
