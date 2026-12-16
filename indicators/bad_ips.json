@@ -337,10 +337,10 @@
   },
   "159.89.137.225": {
     "first_seen": "2026-12-16T11:52:15.537-0500",
-    "last_seen": "2026-12-16T11:52:15.537-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-16T11:52:17.773-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "16.5.0.241": {
     "first_seen": "2026-09-19T17:14:41.332-0400",
