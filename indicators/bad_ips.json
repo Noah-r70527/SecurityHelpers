@@ -281,10 +281,10 @@
   },
   "140.83.55.40": {
     "first_seen": "2026-12-24T07:54:08.700-0500",
-    "last_seen": "2026-12-24T07:54:08.700-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-24T07:54:09.310-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "142.93.120.213": {
     "first_seen": "2026-11-17T21:40:36.824-0500",
