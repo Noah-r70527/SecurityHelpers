@@ -43,10 +43,10 @@
   },
   "100.29.192.29": {
     "first_seen": "2026-12-23T12:42:34.479-0500",
-    "last_seen": "2026-12-23T12:42:34.479-0500",
+    "last_seen": "2026-12-25T14:52:28.381-0500",
     "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "100.29.192.39": {
     "first_seen": "2026-12-23T13:42:34.604-0500",
