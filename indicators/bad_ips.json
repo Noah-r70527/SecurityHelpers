@@ -701,10 +701,10 @@
   },
   "165.22.34.8": {
     "first_seen": "2026-12-26T07:52:22.001-0500",
-    "last_seen": "2026-12-26T07:53:24.208-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-26T07:53:25.277-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 3
+    "strikes": 4
   },
   "165.227.34.141": {
     "first_seen": "2026-09-23T09:47:28.422-0400",
