@@ -323,10 +323,10 @@
   },
   "122.9.42.71": {
     "first_seen": "2026-12-27T08:21:27.275-0500",
-    "last_seen": "2026-12-27T08:21:27.275-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-27T08:21:27.971-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "123.125.21.155": {
     "first_seen": "2026-10-08T14:16:16.354-0400",
