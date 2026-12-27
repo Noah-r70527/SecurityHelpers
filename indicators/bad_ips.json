@@ -876,10 +876,10 @@
   },
   "180.76.133.78": {
     "first_seen": "2026-12-27T14:04:31.251-0500",
-    "last_seen": "2026-12-27T14:04:31.251-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-27T14:04:31.900-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "185.199.92.28": {
     "first_seen": "2026-09-21T13:37:12.348-0400",
