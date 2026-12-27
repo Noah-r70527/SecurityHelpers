@@ -190,10 +190,10 @@
   },
   "101.126.21.192": {
     "first_seen": "2026-12-26T21:34:10.500-0500",
-    "last_seen": "2026-12-26T21:34:10.500-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-26T21:34:10.612-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "103.153.183.182": {
     "first_seen": "2026-11-18T12:20:12.994-0500",
