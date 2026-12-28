@@ -1616,10 +1616,10 @@
   },
   "8.166.112.93": {
     "first_seen": "2026-12-27T19:27:11.111-0500",
-    "last_seen": "2026-12-27T19:27:11.111-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-27T19:27:12.016-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "8.234.217.121": {
     "first_seen": "2026-09-22T19:29:24.160-0400",
