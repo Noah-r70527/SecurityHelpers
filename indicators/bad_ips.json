@@ -1399,10 +1399,10 @@
   },
   "45.55.55.47": {
     "first_seen": "2026-12-29T12:56:12.273-0500",
-    "last_seen": "2026-12-29T12:56:12.273-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-29T12:56:12.448-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "45.61.188.202": {
     "first_seen": "2026-09-10T22:06:43Z",
