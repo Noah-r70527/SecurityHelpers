@@ -1030,10 +1030,10 @@
   },
   "2.24.204.169": {
     "first_seen": "2026-12-28T22:47:14.851-0500",
-    "last_seen": "2026-12-28T22:47:14.851-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-28T22:47:14.986-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "20.106.55.67": {
     "first_seen": "2026-12-12T13:05:21.784-0500",
