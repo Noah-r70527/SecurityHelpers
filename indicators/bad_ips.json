@@ -1100,10 +1100,10 @@
   },
   "204.48.23.79": {
     "first_seen": "2026-12-29T21:09:57.427-0500",
-    "last_seen": "2026-12-29T21:09:57.427-0500",
-    "reason": "Possible port scan detected",
+    "last_seen": "2026-12-29T21:09:58.278-0500",
+    "reason": "Probable port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "204.48.29.147": {
     "first_seen": "2026-10-08T11:46:07.718-0400",
