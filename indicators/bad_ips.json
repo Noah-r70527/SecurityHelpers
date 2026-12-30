@@ -457,9 +457,9 @@
   "141.95.206.34": {
     "first_seen": "2026-12-30T07:18:29.984-0500",
     "last_seen": "2026-12-30T07:18:29.984-0500",
-    "reason": "Probable port scan detected",
+    "reason": "Possible port scan detected",
     "source": "wazuh",
-    "strikes": 1
+    "strikes": 2
   },
   "141.98.206.43": {
     "first_seen": "2026-12-29T03:02:29.070-0500",
