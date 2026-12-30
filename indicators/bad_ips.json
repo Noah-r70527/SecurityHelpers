@@ -1306,6 +1306,13 @@
     "source": "wazuh",
     "strikes": 1
   },
+  "4.246.9.202": {
+    "first_seen": "2026-12-29T19:22:43.398-0500",
+    "last_seen": "2026-12-29T19:22:43.398-0500",
+    "reason": "Possible port scan detected",
+    "source": "wazuh",
+    "strikes": 1
+  },
   "43.106.53.56": {
     "first_seen": "2026-09-29T00:42:17.045-0400",
     "last_seen": "2026-09-29T00:42:18.617-0400",
